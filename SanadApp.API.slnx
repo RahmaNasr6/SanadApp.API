@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Sanad.BLL/Sanad.BLL.csproj" />
+  <Project Path="Sanad.Core/Sanad.Core.csproj" />
+  <Project Path="Sanad.DAL/Sanad.DAL.csproj" />
+  <Project Path="Sanad.Shared/Sanad.Shared.csproj" />
+  <Project Path="SanadApp.API/SanadApp.API.csproj" />
+</Solution>
